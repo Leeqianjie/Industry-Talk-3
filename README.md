@@ -86,14 +86,6 @@ The session also encouraged me to improve my programming, networking and problem
 Overall, this talk helped me understand the importance of connecting theoretical knowledge with practical applications in the real world.
 
 
-## 📚 7. References
-
-1. TIS Webinar Industry Talk 3. *IoT in Action: Connecting Technology to Real-World Solutions*. Speaker: Mr. Eric Low, AeroGreen Asia Sdn. Bhd.
-2. International Telecommunication Union (ITU). (2012). *Overview of the Internet of Things*. ITU-T Recommendation Y.4000/Y.2060. https://www.itu.int/rec/T-REC-Y.2060
-3. International Telecommunication Union (ITU). (2015). *Framework of the Web of Things*. ITU-T Recommendation Y.4401/Y.2068. https://www.itu.int/rec/T-REC-Y.2068
-
----
-
 <p align="center">
   🌟 **Thank You for Visiting My E-Portfolio!** 🌟
   
