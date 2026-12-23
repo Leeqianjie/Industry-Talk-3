@@ -79,16 +79,16 @@ An IoT system generally involves several important components that work together
        └───────┬───────┘
                |
                ▼
-       ┌───────────────┐
+       ┌────────────────┐
        │ MICROCONTROLLER│
        │ Data Processing│
-       └───────┬───────┘
+       └───────┬────────┘
                |
                ▼
-       ┌───────────────┐
-       │ CONNECTIVITY  │
+       ┌────────────────┐
+       │ CONNECTIVITY   │
        │ Wi-Fi / Network│
-       └───────┬───────┘
+       └───────┬────────┘
                |
                ▼
        ┌───────────────┐
@@ -98,8 +98,8 @@ An IoT system generally involves several important components that work together
                |
                ▼
        ┌───────────────┐
-       │ APPLICATION  │
-       │ Monitoring   │
+       │ APPLICATION   │
+       │ Monitoring    │
        │ Device Control│
        └───────────────┘
 
