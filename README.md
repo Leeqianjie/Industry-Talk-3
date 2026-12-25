@@ -11,6 +11,11 @@
 
 *Exploring how the Internet of Things connects technology with real-world solutions.*
 
+
+<p align="center">
+  <img src="images/picture4.png" width="500" alt="Industry Talk Photo">
+</p>
+
 </div>
 
 ---
