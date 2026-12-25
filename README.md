@@ -13,7 +13,7 @@
 
 
 <p align="center">
-  <img src="images/picture4.png" width="500" alt="Industry Talk Photo">
+  <img src="images/屏幕截图 2026-12-25 222020.png" width="500" alt="Industry Talk Photo">
 </p>
 
 </div>
